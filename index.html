@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Aurèle Manelfe</title>
+<meta name="description" content="Aurèle Manelfe, level designer: Tour de France & Pro Cycling Manager 2023, Styx maps, Pushback, Neon Skyline and more.">
+<link rel="icon" href="media/img/logo.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Patrick+Hand&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header id="top">
+  <a class="who" href="#"><b>Aurèle Manelfe</b><span data-t="role">Level designer</span></a>
+  <nav>
+    <button type="button" id="followBtn" data-t="follow">Follow the path</button>
+    <button type="button" id="listBtn" data-t="list">All projects</button>
+    <a href="#about" id="aboutTop" data-t="about">About me</a>
+    <a id="cvTop" target="_blank" rel="noopener" data-t="resume">Resume (PDF)</a>
+    <button type="button" id="lang" aria-label="Français">FR</button>
+  </nav>
+</header>
+
+<main id="world">
+  <svg id="map" role="group" aria-label="Map of my projects"></svg>
+  <div id="legend"></div>
+</main>
+
+<aside id="card" hidden aria-live="polite">
+  <button type="button" class="x" id="cardClose" aria-label="Close">×</button>
+  <div id="cardIn"></div>
+</aside>
+
+<section id="list" hidden role="dialog" aria-modal="true" aria-labelledby="listTitle">
+  <div class="sheet">
+    <button type="button" class="x" id="listClose" aria-label="Close">×</button>
+    <h2 id="listTitle" data-t="list">All projects</h2>
+    <div id="listIn"></div>
+  </div>
+</section>
+
+<article id="view" hidden></article>
+
+<div id="box" hidden>
+  <button class="x" id="boxClose" type="button" aria-label="Close">×</button>
+  <button class="nav prev" id="boxPrev" type="button" aria-label="Previous">←</button>
+  <img id="boxImg" alt="">
+  <button class="nav next" id="boxNext" type="button" aria-label="Next">→</button>
+  <p id="boxCount"></p>
+</div>
+
+<script src="config.js"></script>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
