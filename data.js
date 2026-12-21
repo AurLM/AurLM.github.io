@@ -1,7 +1,7 @@
 window.SITE = {
   name: "Aurèle Manelfe",
   linkedin: "https://www.linkedin.com/in/aur%C3%A8le-manelfe-58170a209/",
-  cv: { en: "CV_2025-06-20_Aurele_MANELFE.pdf", fr: "CV_Aurele_MANELFE_FR.pdf" },
+  cv: { en: "CV_Aurele_MANELFE_EN.pdf", fr: "CV_Aurele_MANELFE_FR.pdf" },
 
   ui: {
     en: {
@@ -72,7 +72,7 @@ window.SITE = {
     }
   },
 
-  sizes: { "CV_2025-06-20_Aurele_MANELFE.pdf": 0.4, "CV_Aurele_MANELFE_FR.pdf": 0.8, "Stages_TDF_PCM_23_AM-1.pdf": 3.2,
+  sizes: { "CV_Aurele_MANELFE_EN.pdf": 0.8, "CV_Aurele_MANELFE_FR.pdf": 0.8, "Stages_TDF_PCM_23_AM-1.pdf": 3.2,
     "Etape_PCM23_TDF23_Aurele_Manelfe.pdf": 3.2, "LDD-PushBack-1.pdf": 4.4, "PushBack_GDD.pdf": 9.9, "Soutenance-Neon-Skyline.pdf": 46,
     "MANELFE_Aurele_LevelDesign_Doc.pdf": 0.8, "DocumentationStyx_Buildings.pdf": 2.9, "MANELFE_Aurele_Castle_Documentation.pdf": 7.3,
     "MagicalRemoval_LivretDe_Niveau.pdf": 4.8, "MagicalRemoval_GDD.pdf": 4.8, "DespairSkies_GDD.pdf": 12.3, "CrazyFactory_GDD.pdf": 93,
