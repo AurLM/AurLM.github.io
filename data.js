@@ -82,8 +82,8 @@ window.SITE = {
 
   about: {
     portrait: "portrait",
-    en: "Hi, my name is Aurèle Manelfe. I'm a student at ICAN design, doing my master's in level design. I love playing around and having fun creating my layouts! This job is thrilling and exciting and I can't get enough of it!",
-    fr: "Bonjour ! Je m'appelle Aurèle Manelfe et je suis un passionné de level design, actuellement en 5ème année à l'ICAN ; je poursuis mes études avec un master en level design. J'adore explorer les différents éditeurs et faire des blockings de niveaux sur plusieurs styles de jeu.",
+    en: "Hi, my name is Aurèle Manelfe. I finished my master's in level design at ICAN at the end of 2025, and I'm now looking for a permanent or fixed-term position as a Level Designer or Technical Level Designer. I love playing around and having fun creating my layouts! This job is thrilling and exciting and I can't get enough of it!",
+    fr: "Bonjour ! Je m'appelle Aurèle Manelfe et je suis un passionné de level design. J'ai terminé mon master Level Design à l'ICAN fin 2025 et je cherche aujourd'hui un CDI ou CDD en tant que Level Designer ou Technical Level Designer. J'adore explorer les différents éditeurs et faire des blockings de niveaux sur plusieurs styles de jeu.",
     tools: ["Unity", "Unreal Engine", "Adobe InDesign"],
     jobs: [
       { years: { en: "2021 – 2022", fr: "2021 – 2022" }, place: "HyperSeries", where: { en: "Remote", fr: "Distanciel" },
@@ -95,7 +95,7 @@ window.SITE = {
         text: { en: "Two commercially released cycling games where I worked as a level designer within the Cyanide studio teams. I contributed to the game creation by designing 10 stages for the Tour de France and 15 stages for PCM.",
                 fr: "Deux jeux de vélo commercialement publiés, où j'ai travaillé en tant que level designer au sein des équipes du studio Cyanide. J'ai participé à la création du jeu en faisant 10 étapes du Tour de France et 15 étapes pour PCM." },
         project: "tdf-pcm-2023" },
-      { years: { en: "2024 – today", fr: "2024 – aujourd'hui" }, place: "Ricorp", where: { en: "", fr: "" },
+      { years: { en: "2024 – 2026", fr: "2024 – 2026" }, place: "Ricorp", where: { en: "", fr: "" },
         title: { en: "Level designer", fr: "Level designer" },
         text: { en: "Design of video game concepts not yet released, full NDA.",
                 fr: "Travail sur des nouvelles releases. Studio Ricorp qui se base sur la création de concepts flash pour une maison d'édition." } }
